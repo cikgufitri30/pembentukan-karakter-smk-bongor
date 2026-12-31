@@ -1,0 +1,16 @@
+PAKEJ PWA PEMBENTUKAN KARAKTER SMK BONGOR
+
+Fail:
+- index.html: halaman portal/pelancaran
+- manifest.json: nama, ikon dan tetapan PWA
+- service-worker.js: cache aset portal
+- ikon PNG: lencana rasmi SMK Bongor
+
+PENTING:
+Pakej ini ialah portal PWA untuk melancarkan Google Apps Script Web App sedia ada. Ia tidak memindahkan data atau menggantikan sistem Apps Script.
+Fail mesti dihoskan pada HTTPS yang menyokong fail statik dan service worker (contohnya GitHub Pages atau hosting/domain sekolah).
+
+Pemasangan:
+Android: buka URL portal dalam Chrome > menu ⋮ > Install app / Add to Home screen.
+iPhone: buka URL portal dalam Safari > Share > Add to Home Screen.
+Akses sistem Apps Script masih mengikut tetapan deployment asal.
